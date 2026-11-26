@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/brunolieps/bruno-lira-portfolio/main/src/readme-banner.jpg" alt="Bruno Lira, designer gráfico e web, com um gato no ombro" width="100%">
+  <img src="https://raw.githubusercontent.com/brunolieps/brunolieps/main/src/readme-banner.jpg" alt="Bruno Lira, designer gráfico e web, com um gato no ombro" width="100%">
 </div>
 
 <h1 align="center">Bruno Lira</h1>
